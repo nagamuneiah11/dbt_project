@@ -1,0 +1,17 @@
+
+sources:
+  - name: raw
+    database: DBT_PROJECT 
+    schema:  DBT_SCHEMA 
+    tables:
+      - name:  customer_raw
+
+models:
+  - name: first_model
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+          
+       
